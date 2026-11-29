@@ -4,10 +4,12 @@
     <TargetFramework>net8.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="..\src\Hid.cs" />
     <Compile Include="..\src\Devices.cs" />
     <Compile Include="..\src\Log.cs" />
+    <Compile Include="..\src\Icons.cs" />
   </ItemGroup>
 </Project>
